@@ -1,3 +1,6 @@
+
+<img alt="voice_identity" src="https://github.com/user-attachments/assets/c7d20a13-9975-4c0d-a378-148d37cb61aa" />
+
 # Voice Identity Developer Wiki
 
 ## Overview
